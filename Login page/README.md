@@ -1,7 +1,7 @@
 
-  # Interactive Eye-Following Card (Community)
+  # Familyfy Login Component
 
-  This is a code bundle for Interactive Eye-Following Card (Community). The original project is available at https://www.figma.com/design/fZHvylHzTls7zHlP6pv53J/Interactive-Eye-Following-Card--Community-.
+  This is the login component for Familyfy - a family quiz application. This component provides an interactive eye-following card interface for user authentication.
 
   ## Running the code
 

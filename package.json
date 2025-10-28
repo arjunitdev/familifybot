@@ -1,5 +1,5 @@
 {
-  "name": "vibrant-animal-adventures",
+  "name": "familify",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -56,7 +56,7 @@
     "typescript": "^5.2.2",
     "vite": "^5.1.0"
   },
-  "description": "This project includes a streaming chat implementation that provides real-time responses from OpenAI's GPT model.",
+  "description": "Familify - A fun family quiz app with educational content and interactive features.",
   "main": "eslint.config.js",
   "directories": {
     "lib": "lib"
