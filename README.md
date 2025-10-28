@@ -90,11 +90,6 @@ VITE_SUPABASE_SERVICE_ROLE_KEY=your_service_role_key
 - State Management: React Context API
 - Animations: Lottie for feedback animations
 
-# Welcome to your Lovable project
-
-## Project info
-
-
 ## How can I edit this code?
 
 There are several ways of editing your application.
